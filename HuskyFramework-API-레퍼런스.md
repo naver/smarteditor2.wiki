@@ -67,7 +67,7 @@ None
 
 **Remarks**
 
-메시지 핸들러 매핑 정보 전체를 재생성하는 createMessageMap() 함수와 달리 특정 Husky 플러그 인을 지정하여 메시지 핸들러 매핑 정보에 메시지 핸들러를 추가한다. 추가할 메시지 핸들러를 정확히 알고 있는 경우 createMessageMap() 함수를 사용하여 메시지 핸들러 매핑 정보를 갱싞할 때보다 효율적이다.
+메시지 핸들러 매핑 정보 전체를 재생성하는 createMessageMap() 함수와 달리 특정 Husky 플러그 인을 지정하여 메시지 핸들러 매핑 정보에 메시지 핸들러를 추가한다. 추가할 메시지 핸들러를 정확히 알고 있는 경우 createMessageMap() 함수를 사용하여 메시지 핸들러 매핑 정보를 갱신할 때보다 효율적이다.
 
 **Example Code**
 
@@ -276,7 +276,7 @@ oHuskyCore.registerBrowserEvent(elObject, sEvent, sMessage, aParams, nDelay);
 (Array) aParams [Optional]  
 [in] 메시지와 함께 전송할 파라미터  
 (Number) nDelay [Optional]  
-[in] 지연시킬 시갂(ms)  
+[in] 지연시킬 시간(ms)  
 
 **Return Values**
 
@@ -541,7 +541,7 @@ oHuskyCore.exec("REGISTER_BROWSER_EVENT", [elObject, sEvent, sMessage, aParams, 
 (Array) aParams [Optional]  
 [in] 메시지와 함께 전송할 파라미터  
 (Number) nDelay [Optional]  
-[in] 지연시킬 시갂(ms)  
+[in] 지연시킬 시간(ms)  
 
 **Return Values**
 
